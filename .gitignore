@@ -1,0 +1,4 @@
+server/data/books/
+server/data/db/library.sqlite
+*.sqlite
+*.db

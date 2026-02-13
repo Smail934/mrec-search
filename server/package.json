@@ -1,0 +1,38 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/app.js",
+    "start": "node src/app.js",
+    "seed": "node scripts/00_seed_one_book.js",
+    "download": "node scripts/01_download_books.js",
+    "ingest": "node scripts/02_ingest_to_sqlite.js",
+    "graph": "node scripts/03_build_jaccard_graph.js",
+    "pagerank": "node scripts/04_pagerank.js",
+    "repairmeta": "node scripts/06_repair_meta_from_txt.js",
+    "index": "node --max-old-space-size=4096 scripts/07_build_inverted_index.js",
+    "sim": "node scripts/08_compute_similarity.js",
+    "centrality": "node scripts/10_centralities.js",
+    "lev": "node scripts/11_lev_pairs.js"
+
+
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^4.22.1",
+    "fast-levenshtein": "^3.0.0",
+    "graphology": "^0.26.0",
+    "graphology-metrics": "^2.4.0"
+  }
+}
